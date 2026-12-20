@@ -10,6 +10,9 @@ Alamat: https://rat.myaconsulting.xyz
 | `index.html` | Seluruh halaman website |
 | `CNAME` | Menghubungkan GitHub Pages dengan domain `rat.myaconsulting.xyz`. Jangan dihapus. |
 | `og-image.png` | Gambar pratinjau saat link dibagikan (1200×630 px) |
+| `favicon.ico`, `favicon-16.png`, `favicon-32.png` | Ikon kecil di tab browser |
+| `apple-touch-icon.png` | Ikon saat website disimpan ke layar utama iPhone/iPad |
+| `icon-192.png`, `icon-512.png` | Ikon cadangan ukuran besar (logo MYA) |
 | `README.md` | Panduan ini |
 
 ## Cara mengubah harga, kontak, dan teks promosi
